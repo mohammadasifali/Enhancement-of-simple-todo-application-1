@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.todo-item-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+}
+.todo-item-title {
+  color: #000000;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+.delete-button {
+  color: #ff0b37;
+  font-size: 15px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  background-color: transparent;
+  height: 40px;
+  width: 60px;
+  border: none;
+  border-width: 2px;
+  border-color: #ff0b37;
+  border-radius: 8px;
+  border-style: solid;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 8px;
+  padding-right: 8px;
+  margin-left: 16px;
+  cursor: pointer;
+  outline: none;
+}
+@media screen and (min-width:768px){
+  .todo-item-title{
+    font-size: 24px;
+
+  }
+  .delete-button{
+    font-size: 12px;
+  }
+}
+ 
